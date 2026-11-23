@@ -1,0 +1,59 @@
+version: 1
+
+# Converted from Zenodo record 15126384 (https://zenodo.org/records/15126384).
+project:
+  id: isp-chen-2025-relational-transfer-learning
+  title: "Relational Knowledge in ANNs in the Context of Transfer Learning"
+  doi: 10.5281/zenodo.15126384
+  date: 2025-05-19
+  authors:
+  - name:
+      given: "Stephen"
+      family: "Chen"
+    affiliations:
+    - "Applied Research Laboratories, The University of Texas at Austin"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Alisa"
+      family: "Leshchenko"
+    affiliations:
+    - "Center for Theoretical Neuroscience, Columbia University, New York City, United States"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Zeynab"
+      family: "Razzaghpanah"
+    affiliations:
+    - "Interdisciplinary Center for Scientific Computing (IWR), Heidelberg University, Heidelberg, Germany"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Shilai"
+      family: "Yang"
+    affiliations:
+    - "Brown University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Khajehnejad"
+      family: "Moein"
+    affiliations:
+    - "Monash University, Melbourne, Australia"
+    # roles: from the CRediT sheet
+  keywords:
+  - "Transitive Inference"
+  - "Representational Similarity"
+  - "Latent Representation"
+  - "RNN"
+  github: https://github.com/impact-scholars/chen-2025-relational-transfer-learning
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/trONXN73uI8?feature=shared
+  - file: "ISP2025-Transitive-Relations-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/trONXN73uI8?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
