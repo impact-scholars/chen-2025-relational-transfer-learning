@@ -1,33 +1,61 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126384 (https://zenodo.org/records/15126384): manuscript PDF,
+# supplemental PDF, public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-chen-2025-relational-transfer-learning
+  title: "Relational Knowledge in ANNs in the Context of Transfer Learning"
+  doi: 10.5281/zenodo.15126384
+  date: 2025-05-19
+  authors:
+  - name: Stephen Chen
+    affiliations:
+    - University of Texas, Austin, United States
+    roles: [Conceptualization, Data curation, Investigation, Methodology, Software, Validation, Writing - review & editing]
+  - name: Alisa Leshchenko
+    orcid: 0000-0003-1288-5718
+    email: al4758@columbia.edu
+    corresponding: true
+    affiliations:
+    - Center for Theoretical Neuroscience, Columbia University, New York City, United States
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Validation, Writing - original draft, Writing - review & editing]
+  - name: Zeynab Razzaghpanah
+    affiliations:
+    - Interdisciplinary Center for Scientific Computing (IWR), Heidelberg University, Heidelberg, Germany
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Shilai Yang
+    affiliations:
+    - Brown University, Providence, United States
+    roles: [Conceptualization, Data curation, Investigation, Methodology, Software, Visualization, Writing - review & editing]
+  - name: Moein Khajehnejad
+    affiliations:
+    - Monash University, Melbourne, Australia
+    roles: [Supervision, Writing - review & editing]
+  keywords:
+  - Transitive Inference
+  - Representational Similarity
+  - Latent Representation
+  - RNN
   github: https://github.com/impact-scholars/chen-2025-relational-transfer-learning
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
+  downloads:
+  - title: Seminar Presentation
+    url: https://www.youtube.com/watch?v=trONXN73uI8
+  - file: ISP2025-Transitive-Relations-Code.zip
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://www.youtube.com/watch?v=trONXN73uI8
     oaktree-sapling:
       edition: isp-micropublication-2024
