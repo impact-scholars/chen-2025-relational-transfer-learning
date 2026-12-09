@@ -13,6 +13,10 @@ acknowledgements: |
   We acknowledge the Impact Scholars Program and recognize the prior mentorship contributions of Samuel Lippl.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126384>.
+:::
+
 # Related Work and Theoretical Background
 
 The study of abstract relational representations has deep roots in cognitive science. Early models proposed that abstract concepts arise as distributed neural patterns encoding relational properties [@kemp2008]. In ANNs, research shows that that latent spaces can reflect relational structures. For instance, {cite:t}`yang2019` found that recurrent neural networks (RNN) trained on diverse cognitive tasks form specialized yet overlapping activity clusters, suggesting that abstract relational representations can emerge despite surface-level task differences. In the context of Transitive Inference (TI), prior studies have shown that when networks are trained on adjacent pair comparisons, they can successfully generalize to non-adjacent items, thereby inferring a global linear order. This result is significant because it implies that the network is not simply memorizing pairwise relationships but is instead constructing a more general, abstract representation. [@diantonio2024; @lippl2024]
